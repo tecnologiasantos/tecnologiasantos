@@ -18,4 +18,4 @@ Oracle (OCI) · AWS · Microsoft · IBM · Canonical
 AWS · Oracle Cloud · Huawei Cloud · Cloudflare Workers · Terraform · Docker · Python · Go · JavaScript · LLM integration & MCP servers
 
 ## Contact
-🌐 [tecnologiasantos.com](https://tecnologiasantos.com) · 💼 [LinkedIn](https://www.linkedin.com/in/tecnologiasantos/) · ✉️ support@tecnologiasantos.com
+🌐 [tecnologiasantos.com](https://tecnologiasantos.com) · 💼 [LinkedIn](https://www.linkedin.com/feed/foryou/) · ✉️ support@tecnologiasantos.com
